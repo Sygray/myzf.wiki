@@ -1,3 +1,3 @@
 sidebar
-*[[home]]
-  *[[page2]]
+  *  [[home]]
+    *  [[page2]]
